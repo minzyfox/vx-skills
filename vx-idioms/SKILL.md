@@ -239,3 +239,13 @@ A reader, and a later change, can then tell a fact about the machine from a choi
 8. Is each `unsafe` block small and explained? Does `vxc --audit` list only the trusted code that
    you expect?
 9. Did `vx-format` run, and does the program compile with no warnings?
+
+## Further reading
+
+- [Vx for Rust programmers](https://vxlang.org/docs/for-rust-programmers.html), a chapter of
+  the Vx book. It lists each Rust habit that does not carry over to Vx, with the Rust form and
+  the Vx form. Read it first when the code does not compile because it is written like Rust.
+- [vx-guides](https://github.com/vx-lang/qwen-vx/tree/main/docs/vx-guides), in the qwen-vx
+  repository. Each guide teaches a model to write one kind of Vx program: basics, GPU, tasks,
+  tensors or unsafe code. They are made from chapters of the Vx book. Read the guide for the
+  kind of program that you write.

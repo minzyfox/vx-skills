@@ -18,3 +18,9 @@ cp -R vx-idioms /path/to/project/.claude/skills/
 ```
 
 The examples run with `vxc` from their folder, such as `vxc vx-idioms/examples/contracts.vx`.
+
+## See also
+
+- [Vx for Rust programmers](https://vxlang.org/docs/for-rust-programmers.html), in the Vx book.
+- [vx-guides](https://github.com/vx-lang/qwen-vx/tree/main/docs/vx-guides), guides that teach a
+  model to write Vx, one for each kind of program.
